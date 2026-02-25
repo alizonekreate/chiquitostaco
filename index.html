@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiquito's Taco</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #ffe5b4;
+            background-image: url('mexico.png');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #000000;
+            font-weight: bold;
+        }
+
+        header {
+            background-color: rgba(255,102,0, 0.95);
+            padding: 10px;
+            text-align: center;
+            font-family: 'Fredoka One', cursive;
+            color: #fff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.995);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #FFD700;
+        }
+
+        section {
+            padding: 30px 20px;
+            background-color: rgba(255,255,255,0.94);
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        section h2 {
+            text-align: center;
+            font-family: 'Fredoka One', cursive;
+            color: #FF4500;
+        }
+
+        .menu-item {
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: #fff3e0;
+            transition: transform 0.3s, box-shadow 0.3s;          
+            width: 30%;               
+            max-width: 400px;  
+            display: inline-flex;
+            margin: 8px auto;
+        }
+            
+
+        .menu-description {
+            flex: 2;
+        }
+
+        .menu-price {
+            font-weight: bold;
+            color: #FF4500;
+            font-size: 1.1em;
+        }
+
+        .order-btn {
+           display: inline-block;
+           padding: 10px 10px;
+           background-color: #FF4500;
+           color: #fff;
+           border-radius: 5px;
+           text-decoration: none;
+           font-weight: bold;
+           transition: 0.3s;
+           margin: 10px auto;
+        }
+
+        .order-btn:hover {
+            background-color: #145dbf;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(255,102,0,0.85);
+            color: #fff;
+            margin-top: 20px;
+            box-shadow: 0 -4px 6px rgba(0,0,0,0.3);
+        }
+        
+        #hero {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .hero-image {
+            width: auto;
+            max-height: 400px; 
+            object-fit: cover;
+            border-radius: 265px;
+        }
+        
+        .hero-description {
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: #fff3e0;
+            margin: 10px 0;
+            transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+.food-image {
+    display: block;
+    margin: 0 auto;
+    width: 70%;         
+    max-width: 1000px;     
+    height: 400px;      
+    object-fit: cover;    
+    border-radius: 15px; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.menu-container {
+    display: grid;  
+       grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+}
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 2em;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    .menu-item {
+        width: 90%;
+        max-width: 100%;
+    }
+
+    .food-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-image {
+        width: 80%;
+        height: auto;
+        max-height: 250px;
+    }
+
+    section {
+        padding: 25px 15px;
+    }
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Chiquito's Taco</h1>
+    <nav>
+        <a href="#tacos">Tacos</a>
+        <a href="#nachos">Nachos</a>
+        <a href="#wraps">Wraps</a>
+        <a href="#burrito">Burrito</a>
+        <a href="#quesadilla">Quesadilla</a>
+        <a href="#premium">Premium</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="hero">
+    <img src="chiquito.jpeg" 
+         alt="Chiquito's Taco Banner" class="hero-image">
+          <div class="hero-description">
+            <p> At Chiquito's Taco, we serve mouth-watering Mexican-inspired delights made fresh daily! 
+      From our savory tacos, crispy wraps, and cheesy quesadillas to hearty burritos and premium nachos, 
+      every bite is packed with flavor. Perfect for lunch, dinner, or anytime you crave a delicious taco fix! 
+      Order your favorites now and enjoy the authentic taste of Mexico right at home.
+    </p>
+    </div>
+        <a href="https://www.facebook.com/profile.php?id=61569877707928" target="_blank" class="order-btn">Order on Facebook</a>
+    </div>
+</section>
+
+<section id="tacos">
+      <img src="tacos.jpeg" 
+         alt="tacos" class="food-image">
+    <h2>TACOS</h2>
+    <h3>Trio Deals</h3>
+    <div class="menu-item">
+        <div class="menu-description">GROUND BEEF</div>
+        <div class="menu-price">₱215</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">PULLED CHICKEN</div>
+        <div class="menu-price">₱195</div>
+    </div>
+
+    <h3>Solo Deals</h3>
+    <div class="menu-item">
+        <div class="menu-description">GROUND BEEF</div>
+        <div class="menu-price">₱95</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">PULLED CHICKEN</div>
+        <div class="menu-price">₱90</div>
+    </div>
+</section>
+
+<section id="nachos">
+    <img src="nachos.jpeg" 
+         alt="nachos" class="food-image">
+    <h2>NACHOS</h2>
+    <div class="menu-item">
+        <div class="menu-description">BEEF SUPREME</div>
+        <div class="menu-price">₱215</div>    </div>
+    <div class="menu-item">
+        <div class="menu-description">BEEF AND MOZZA</div>
+        <div class="menu-price">₱230</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">CHICKEN SUPREME</div>
+        <div class="menu-price">₱195</div>
+    </div>
+</section>
+
+<section id="wraps">
+    <img src="wraps.jpeg" 
+         alt="wraps" class="food-image">
+    <h2>WRAPS</h2>
+    <div class="menu-item">
+        <div class="menu-description">CRISPY CHICKEN</div>
+        <div class="menu-price">₱195</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">CHEESE BURGER</div>
+        <div class="menu-price">₱200</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">SAUSAGE</div>
+        <div class="menu-price">₱200</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">CHICKEN RANCH</div>
+        <div class="menu-price">₱195</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">SOUTH WEST</div>
+        <div class="menu-price">₱195</div>
+    </div>
+</section>
+
+<section id="burrito">
+    <img src="burritos.jpeg" 
+         alt="burrito" class="food-image">
+    <h2>BURRITO</h2>
+    <div class="menu-item">
+        <div class="menu-description">STEAK</div>
+        <div class="menu-price">₱215</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">GROUND BEEF</div>
+        <div class="menu-price">₱215</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">PULLED CHICKEN</div>
+        <div class="menu-price">₱195</div>
+    </div>
+</section>
+
+<section id="quesadilla">
+    <img src="quesadillas.jpeg" 
+         alt="quesadillas" class="food-image">
+    <h2>QUESADILLA</h2>
+    <h3>Trio Deals</h3>
+    <div class="menu-item">
+        <div class="menu-description">THREE CHEESE</div>
+        <div class="menu-price">₱215</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">GROUND BEEF</div>
+        <div class="menu-price">₱200</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">PULLED CHICKEN</div>
+        <div class="menu-price">₱195</div>
+    </div>
+
+    <h3>Solo Deals</h3>
+    <div class="menu-item">
+        <div class="menu-description">THREE CHEESE</div>
+        <div class="menu-price">₱95</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">GROUND BEEF</div>
+        <div class="menu-price">₱85</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">PULLED CHICKEN</div>
+        <div class="menu-price">₱80</div>
+    </div>
+</section>
+
+<section id="premium">
+    <img src="premium.jpeg" 
+         alt="premium" class="food-image">
+    <h2>PREMIUM</h2>
+    <h3>Trio Deals</h3>
+    <div class="menu-item">
+        <div class="menu-description">PIZZA SUPREME</div>
+        <div class="menu-price">₱215</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">SAUSAGE CON CARNE</div>
+        <div class="menu-price">₱215</div>
+    </div>
+
+    <h3>Solo Deals</h3>
+    <div class="menu-item">
+        <div class="menu-description">PIZZA SUPREME</div>
+        <div class="menu-price">₱95</div>
+    </div>
+    <div class="menu-item">
+        <div class="menu-description">SAUSAGE CON CARNE</div>
+        <div class="menu-price">₱95</div>
+    </div>
+</section>
+
+<section id="location">
+    <h2>Find Us</h2>
+    <p>🕓 Open: 4 PM | Close: 12 AM</p>
+    <p>📍 100 Jacinto St., Pitogo, Taguig</p>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.123456!2d-99.133208!3d19.432608!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff123456789%3A0xabcdef123456!2sTaco%20Store!5e0!3m2!1sen!2smx!4v1697451234567!5m2!1sen!2smx"
+        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: chiquitostaco.2025@gmail.com</p>
+    <p>Phone: 0991 657 9526</p>
+</section>
+
+<footer>
+    &copy; 2025 Chiquito's Taco. All rights reserved.
+</footer>
+
+</body>
+</html>
